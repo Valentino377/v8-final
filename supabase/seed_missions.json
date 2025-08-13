@@ -1,0 +1,90 @@
+[
+  {
+    "branch": "Foundations",
+    "title": "Eye Contact 3 seconds",
+    "description": "Hold friendly eye contact for about 3 seconds in a conversation.",
+    "rarity": "common",
+    "premium": false,
+    "unlock_predicate": {}
+  },
+  {
+    "branch": "Foundations",
+    "title": "Smile First",
+    "description": "Be the first to smile in an interaction.",
+    "rarity": "common",
+    "premium": false,
+    "unlock_predicate": {}
+  },
+  {
+    "branch": "Storytelling",
+    "title": "Tell a 1-minute story",
+    "description": "Share a short story with a clear beginning and ending.",
+    "rarity": "uncommon",
+    "premium": false,
+    "unlock_predicate": {
+      "requires": [
+        "Eye Contact 3 seconds"
+      ]
+    }
+  },
+  {
+    "branch": "Boundary",
+    "title": "Say No Politely",
+    "description": "Decline a request while staying respectful.",
+    "rarity": "uncommon",
+    "premium": false,
+    "unlock_predicate": {}
+  },
+  {
+    "branch": "Challenge",
+    "title": "React to an insult",
+    "description": "De-escalate or deflect a mild insult in real life.",
+    "rarity": "rare",
+    "premium": true,
+    "unlock_predicate": {}
+  },
+  {
+    "branch": "Presence",
+    "title": "Open Posture for 5 minutes",
+    "description": "Maintain an open, relaxed stance during a chat.",
+    "rarity": "common",
+    "premium": false,
+    "unlock_predicate": {}
+  },
+  {
+    "branch": "Networking",
+    "title": "Warm Introduction",
+    "description": "Ask a friend to introduce you to someone new.",
+    "rarity": "uncommon",
+    "premium": true,
+    "unlock_predicate": {
+      "requires": [
+        "Smile First"
+      ]
+    }
+  },
+  {
+    "branch": "Humor",
+    "title": "Light Tease",
+    "description": "Use a friendly, low-risk tease that lands well.",
+    "rarity": "uncommon",
+    "premium": false,
+    "unlock_predicate": {}
+  },
+  {
+    "branch": "Listening",
+    "title": "Reflective Listening",
+    "description": "Paraphrase what someone said to confirm understanding.",
+    "rarity": "common",
+    "premium": false,
+    "unlock_predicate": {}
+  },
+  {
+    "branch": "Energy",
+    "title": "Enter With Energy",
+    "description": "Walk into a room with a smile and upright posture.",
+    "rarity": "common",
+    "premium": false,
+    "unlock_predicate": {}
+  }
+]

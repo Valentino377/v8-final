@@ -1,0 +1,14 @@
+{
+  "name": "charisma-v7-full",
+  "private": true,
+  "scripts": {
+    "setup": "npm --prefix mobile i && npm --prefix backend i && npm --prefix backend run build",
+    "dev": "concurrently -k -n BACKEND,MOBILE \"npm:backend\" \"npm:mobile\"",
+    "backend": "npm --prefix backend run dev",
+    "mobile": "npm --prefix mobile run start",
+    "web": "npm --prefix mobile run web"
+  },
+  "devDependencies": {
+    "concurrently": "8.2.2"
+  }
+}
